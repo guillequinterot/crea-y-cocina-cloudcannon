@@ -1,0 +1,9 @@
+title: Crea y Cocina CloudCannon
+source: .
+markdown: kramdown
+exclude:
+  - node_modules
+  - package-lock.json
+  - package.json
+  - styles.input.css
+  - tailwind.config.js
