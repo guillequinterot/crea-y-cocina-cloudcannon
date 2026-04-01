@@ -5,6 +5,9 @@ Versión del proyecto preparada para CloudCannon/Jekyll, con el contenido separa
 Sitio real del proyecto:
 - https://creaycocina.com/
 
+Repositorio sugerido:
+- `crea-y-cocina-cloudcannon`
+
 Propósito de este repositorio:
 - Servir como base editable desde CloudCannon
 - Mantener el mismo diseño visual y comportamiento de la versión estática
